@@ -16,4 +16,10 @@ With cc65 on `PATH`, run `build.bat`. The output is `tetris.nes`.
 - A: hard drop
 - Start: start / pause
 
+## BUGS
+
+- Why does the L-piece morph like that?
+  However, we are leaving it as is on purpose because we want to examine the AI's output process and how it 'thinks.'
+
 ![tetris, cc65](https://github.com/kadokuratsuyoshi/AI_computing/blob/main/cc65/tetris/tetris.jpg)
+![tetris, cc65](https://github.com/kadokuratsuyoshi/AI_computing/blob/main/cc65/tetris/tetris2.jpg)

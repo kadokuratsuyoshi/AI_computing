@@ -16,4 +16,4 @@ With cc65 on `PATH`, run `build.bat`. The output is `tetris.nes`.
 - A: hard drop
 - Start: start / pause
 
-![tetris, cc65](https://github.com/kadokuratsuyoshi/AI_computing/blob/main/tetris/tetris.jpg)
+![tetris, cc65](https://github.com/kadokuratsuyoshi/AI_computing/blob/main/cc65/tetris/tetris.jpg)

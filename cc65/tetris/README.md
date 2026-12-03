@@ -20,6 +20,7 @@ With cc65 on `PATH`, run `build.bat`. The output is `tetris.nes`.
 
 - VS Code version 1.148.0 + Copilot free
 - cc65 V2.19 - Git eebf54a
+- Mesen Community Edition Version: 2.2.1
 - TL866-II Plus + Xgpro v12.63 (Winbond W27C512 2pcs)
 - NESplit ver 0.30 tetris.nes -> tetris.prg, tetris.chr (mapper 0)
 

@@ -12,7 +12,7 @@ With cc65 on `PATH`, run `build.bat`. The output is `tetris.nes`.
 
 - D-pad Left / Right: move
 - D-pad Down: soft drop
-- B: rotate
+- D-pad Up: rotate
 - A: hard drop
 - Start: start / pause
 
@@ -25,9 +25,10 @@ With cc65 on `PATH`, run `build.bat`. The output is `tetris.nes`.
 - NESplit ver 0.30 tetris.nes -> tetris.prg, tetris.chr (mapper 0)
 
 ## BUGS
-
+(tetris_bug.nes)
 - Why does the L-piece morph like that?
 - However, we are leaving it as is on purpose because we want to examine the AI's output process and how it 'thinks.'
 
 ![tetris, cc65](https://github.com/kadokuratsuyoshi/AI_computing/blob/main/cc65/tetris/tetris.jpg)
 ![tetris, cc65](https://github.com/kadokuratsuyoshi/AI_computing/blob/main/cc65/tetris/tetris2.jpg)
+![tetris, cc65](https://github.com/kadokuratsuyoshi/AI_computing/blob/main/cc65/tetris/tetris3.jpg)

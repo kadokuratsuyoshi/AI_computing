@@ -25,7 +25,7 @@ With cc65 on `PATH`, run `build.bat`. The output is `tetris.nes`.
 - NESplit ver 0.30 tetris.nes -> tetris.prg, tetris.chr (mapper 0)
 
 ## BUGS
-(tetris_bug.nes)
+(tetris_bug.c, tetris_bug.nes)
 - Why does the L-piece morph like that?
 - However, we are leaving it as is on purpose because we want to examine the AI's output process and how it 'thinks.'
 
